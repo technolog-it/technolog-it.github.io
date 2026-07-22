@@ -1,0 +1,129 @@
+<link rel="stylesheet" href="assets/css/style.css">
+<body>
+    <canvas id="matrix"></canvas>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">technolog.blog:~$</div>
+      <nav class="nav">
+        <a href="index.html">home</a>
+        <a href="blog.html">blog</a>
+        <a href="resources.html">resources</a>
+      </nav>
+    </header>
+<section class="terminal">
+  <div class="terminal-header">
+    <span>> resources</span>
+    <span>repository</span>
+  </div>
+
+  <div class="terminal-body">
+
+    <p class="cmd">$ ls repositories/</p>
+
+    <!-- LINUX -->
+    <div class="resource-row">
+      <span class="file-icon">🐧</span>
+      <span>
+        <strong>linux/</strong>
+        <small>assets/files/linux/</small>
+      </span>
+      <span>Linux configs, scripts, docs</span>
+      <span>DIR</span>
+      <span>
+        <a class="open-link" href="assets/files/linux/" target="_blank">
+          open
+        </a>
+      </span>
+    </div>
+
+    <!-- DEVOPS -->
+    <div class="resource-row">
+      <span class="file-icon">⚙️</span>
+      <span>
+        <strong>devops/</strong>
+        <small>assets/files/devops/</small>
+      </span>
+      <span>Docker, CI/CD, automation templates</span>
+      <span>DIR</span>
+      <span>
+        <a class="open-link" href="assets/files/devops/" target="_blank">
+          open
+        </a>
+      </span>
+    </div>
+
+    <!-- NETWORK -->
+    <div class="resource-row">
+      <span class="file-icon">🌐</span>
+      <span>
+        <strong>network/</strong>
+        <small>assets/files/network/</small>
+      </span>
+      <span>Topology, configs, troubleshooting</span>
+      <span>DIR</span>
+      <span>
+        <a class="open-link" href="assets/files/network/" target="_blank">
+          open
+        </a>
+      </span>
+    </div>
+
+    <!-- MEDIAWIKI -->
+    <div class="resource-row">
+      <span class="file-icon">🧠</span>
+      <span>
+        <strong>mediawiki/</strong>
+        <small>wiki.yourdomain.com</small>
+      </span>
+      <span>Full technical knowledge base</span>
+      <span>WIKI</span>
+      <span>
+        <a class="open-link" href="https://wiki.yourdomain.com" target="_blank">
+          open
+        </a>
+      </span>
+    </div>
+
+  </div>
+</section>
+<script>
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const chars = "01アイウエオカキクケコサシスセソ";
+const fontSize = 14;
+let columns = Math.floor(canvas.width / fontSize);
+let drops = Array(columns).fill(1);
+
+function drawMatrix() {
+  ctx.fillStyle = "rgba(5, 7, 4, 0.08)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.fillStyle = "#00ff88";
+  ctx.font = fontSize + "px monospace";
+
+  for (let i = 0; i < drops.length; i++) {
+    const text = chars[Math.floor(Math.random() * chars.length)];
+    ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+      drops[i] = 0;
+    }
+
+    drops[i]++;
+  }
+}
+
+setInterval(drawMatrix, 45);
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  columns = Math.floor(canvas.width / fontSize);
+  drops = Array(columns).fill(1);
+});
+</script>
+</body>

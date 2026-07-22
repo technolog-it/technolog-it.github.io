@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog | Anar</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">technolog.blog:~$</div>
+      <nav class="nav">
+        <a href="index.html">home</a>
+        <a href="blog.html">blog</a>
+        <a href="resources.html">resources</a>
+      </nav>
+    </header>
+
+    <section class="terminal">
+      <div class="terminal-header">
+        <span>&gt; blog</span>
+        <span>posts</span>
+      </div>
+      <div class="terminal-body file-list">
+        <p class="cmd">$ ls blog/</p>
+
+        <p>
+          <strong>
+            <a href="blog/network-redesign.html">network-redesign.html</a>
+          </strong>
+          — How I approach enterprise network modernization
+        </p>
+
+        <p>
+          <strong>
+            <a href="blog/nginx-reverse-proxy.html">nginx-reverse-proxy.html</a>
+          </strong>
+          — Real-world reverse proxy notes
+        </p>
+
+        <p>
+          <strong>
+            <a href="blog/ai-for-sysadmins.html">ai-for-sysadmins.html</a>
+          </strong>
+          — Practical AI use cases for infrastructure teams
+        </p>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Network Redesign | Anar Blog</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">anar@blog:~/network-redesign$</div>
+      <nav class="nav">
+        <a href="../index.html">home</a>
+        <a href="../blog.html">blog</a>
+        <a href="../resources.html">resources</a>
+      </nav>
+    </header>
+
+    <article class="terminal blog-post">
+      <div class="terminal-header">
+        <span>&gt; network-redesign.html</span>
+        <span>blog post</span>
+      </div>
+
+      <div class="terminal-body post-body">
+        <p class="cmd">$ cat network-redesign.md</p>
+
+        <h1>How I Approach Enterprise Network Modernization</h1>
+        <p class="meta">Published by Anar • Infrastructure • Network Design</p>
+
+        <p>
+          Network modernization is not only about replacing old switches or access points.
+          It is about understanding business dependency, risk, scalability, supportability,
+          and operational continuity.
+        </p>
+
+        <h2>&gt; problem</h2>
+        <p>
+          Many enterprise environments grow over years without a clean design. Legacy switches,
+          mixed vendors, unclear VLAN structure, weak documentation, and single points of failure
+          create operational risk.
+        </p>
+
+        <h2>&gt; approach</h2>
+        <ul>
+          <li>Audit current topology, racks, switches, access points, uplinks, and VLANs.</li>
+          <li>Identify end-of-life equipment and operational risks.</li>
+          <li>Separate business-critical, guest, security, and management traffic.</li>
+          <li>Prepare high-availability design with clear failover paths.</li>
+          <li>Document everything before implementation.</li>
+        </ul>
+
+        <h2>&gt; result</h2>
+        <p>
+          A good redesign gives the business a more stable, scalable, and supportable network.
+          The goal is not only performance — the goal is predictable operations.
+        </p>
+
+        <p class="cmd">$ status: documented</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nginx Reverse Proxy | Anar Blog</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">anar@blog:~/nginx$</div>
+      <nav class="nav">
+        <a href="../index.html">home</a>
+        <a href="../blog.html">blog</a>
+        <a href="../resources.html">resources</a>
+      </nav>
+    </header>
+
+    <article class="terminal blog-post">
+      <div class="terminal-header">
+        <span>&gt; nginx-reverse-proxy.html</span>
+        <span>blog post</span>
+      </div>
+
+      <div class="terminal-body post-body">
+        <p class="cmd">$ cat nginx-reverse-proxy.md</p>
+
+        <h1>Nginx Reverse Proxy Notes</h1>
+        <p class="meta">Published by Anar • Web Server • Infrastructure</p>
+
+        <p>
+          A reverse proxy is one of the simplest and most powerful components in a modern web stack.
+          It can route traffic, terminate SSL, protect backend services, and make deployments cleaner.
+        </p>
+
+        <h2>&gt; common use case</h2>
+        <p>
+          One public server receives traffic on ports 80 and 443, then forwards requests to internal
+          applications running on different ports or containers.
+        </p>
+
+        <h2>&gt; key benefits</h2>
+        <ul>
+          <li>Central SSL termination</li>
+          <li>Cleaner internal app exposure</li>
+          <li>Domain-based routing</li>
+          <li>Better logging and troubleshooting</li>
+        </ul>
+
+        <p class="cmd">$ status: ready_for_lab</p>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI for Sysadmins | Anar Blog</title>
+  <link rel="stylesheet" href="../assets/css/style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">anar@blog:~/ai$</div>
+      <nav class="nav">
+        <a href="../index.html">home</a>
+        <a href="../blog.html">blog</a>
+        <a href="../resources.html">resources</a>
+      </nav>
+    </header>
+
+    <article class="terminal blog-post">
+      <div class="terminal-header">
+        <span>&gt; ai-for-sysadmins.html</span>
+        <span>blog post</span>
+      </div>
+
+      <div class="terminal-body post-body">
+        <p class="cmd">$ cat ai-for-sysadmins.md</p>
+
+        <h1>Practical AI Use Cases for Sysadmins</h1>
+        <p class="meta">Published by Anar • AI • Automation</p>
+
+        <p>
+          AI is not here to replace infrastructure thinking. It is here to remove repetitive work,
+          speed up troubleshooting, and help engineers document and automate better.
+        </p>
+
+        <h2>&gt; useful areas</h2>
+        <ul>
+          <li>Log analysis and incident summaries</li>
+          <li>Script generation and review</li>
+          <li>Documentation generation</li>
+          <li>Monitoring alert explanation</li>
+          <li>Operational checklist creation</li>
+        </ul>
+
+        <h2>&gt; mindset</h2>
+        <p>
+          The best sysadmin does not blindly trust AI output. He validates, tests, and turns it into
+          repeatable operational process.
+        </p>
+
+        <p class="cmd">$ status: automation_enabled</p>
+      </div>
+    </article>
+  </main>
+  <script>
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const chars = "01アイウエオカキクケコサシスセソ";
+const fontSize = 14;
+let columns = Math.floor(canvas.width / fontSize);
+let drops = Array(columns).fill(1);
+
+function drawMatrix() {
+  ctx.fillStyle = "rgba(5, 7, 4, 0.08)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.fillStyle = "#00ff88";
+  ctx.font = fontSize + "px monospace";
+
+  for (let i = 0; i < drops.length; i++) {
+    const text = chars[Math.floor(Math.random() * chars.length)];
+    ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+      drops[i] = 0;
+    }
+
+    drops[i]++;
+  }
+}
+
+setInterval(drawMatrix, 45);
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  columns = Math.floor(canvas.width / fontSize);
+  drops = Array(columns).fill(1);
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anar | Infrastructure & Automation</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <canvas id="matrix"></canvas>
+  <main class="page">
+    <header class="topbar">
+      <div class="brand">technolog.me</div>
+      <nav class="nav">
+        <a href="index.html">home</a>
+        <a href="blog.html">blog</a>
+        <a href="resources.html">resources</a>
+        <a href="#contact">contact</a>
+      </nav>
+    </header>
+
+    <section class="terminal hero">
+      <div class="terminal-header">
+        <span>terminal — anar.sh</span>
+        <span>status: online</span>
+      </div>
+      <div class="terminal-body grid-2">
+        <div>
+          <p class="cmd">$ whoami</p>
+          <h1>Anar Ahmadzada<span class="blink">_</span></h1>
+          <p class="lead">Infrastructure Manager building scalable systems, reliable operations, and AI-powered automation.</p>
+          <p class="meta">15+ years in IT infrastructure • 5+ years leading teams • Baku, Azerbaijan</p>
+          <div class="buttons">
+            <a class="btn" href="#projects">$ view_projects</a>
+            <a class="btn" href="#contact">$ ./connect</a>
+            <a class="btn" href="resources.html">$ resources</a>
+          </div>
+        </div>
+
+        <aside class="sysbox">
+          <p><span>role:</span> Infrastructure Manager</p>
+          <p><span>focus:</span> Systems / Automation / AI</p>
+          <p><span>stack:</span> Linux, Windows, VMware, Docker</p>
+          <p><span>mindset:</span> reliable &gt; flashy</p>
+          <p><span>mission:</span> build systems that think</p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="terminal">
+      <div class="terminal-header"><span>&gt; about.me</span><span>read-only</span></div>
+      <div class="terminal-body">
+        <p class="cmd">$ cat about.txt</p>
+        <p>I design, manage, and optimize enterprise IT environments across servers, virtualization, networking, security, and business-critical systems. My strength is connecting infrastructure discipline with modern automation — turning manual operations into repeatable, reliable workflows.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="terminal">
+      <div class="terminal-header"><span>&gt; core.skills</span><span>loaded</span></div>
+      <div class="terminal-body">
+        <p class="cmd">$ ls skills/</p>
+        <div class="cards">
+          <div class="card">
+            <h3>[Infrastructure]</h3>
+            <ul>
+              <li>Windows Server</li>
+              <li>Linux / RHEL / Ubuntu</li>
+              <li>VMware / Hyper-V</li>
+              <li>SAN / NAS / RAID</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>[Networking]</h3>
+            <ul>
+              <li>VLAN / Routing</li>
+              <li>Cisco / HP / Ruckus</li>
+              <li>Firewall systems</li>
+              <li>Monitoring</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>[DevOps]</h3>
+            <ul>
+              <li>Docker</li>
+              <li>CI/CD</li>
+              <li>Nginx / Apache</li>
+              <li>Grafana / Zabbix</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>[AI + Automation]</h3>
+            <ul>
+              <li>AI workflows</li>
+              <li>Process automation</li>
+              <li>Prompt systems</li>
+              <li>Digital operations</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="terminal">
+      <div class="terminal-header"><span>&gt; selected.projects</span><span>4 items</span></div>
+      <div class="terminal-body">
+        <p class="cmd">$ run projects --featured</p>
+        <div class="projects">
+          <article class="project">
+            <h3>$ network_transformation</h3>
+            <p>Modernized legacy network infrastructure into scalable architecture for business-critical operations.</p>
+          </article>
+          <article class="project">
+            <h3>$ redundant_internet_design</h3>
+            <p>Designed high-availability connectivity to eliminate single points of failure.</p>
+          </article>
+          <article class="project">
+            <h3>$ cctv_consolidation</h3>
+            <p>Planned unified enterprise surveillance architecture with AI analytics readiness.</p>
+          </article>
+          <article class="project">
+            <h3>$ automation_engine</h3>
+            <p>Building AI-powered systems that automate content, workflows, and repetitive operational tasks.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="terminal">
+  <div class="terminal-header">
+    <span>> contact</span>
+    <span>open</span>
+  </div>
+
+  <div class="terminal-body">
+
+    <p class="cmd"> ./connect --with anar</p>
+
+    <p>
+      <a href="https://linkedin.com/in/anar-ahmadzada" target="_blank">
+        $ linkedin
+      </a>
+    </p>
+
+    <p>
+      <a href="https://github.com/technolog-it" target="_blank">
+        $ github
+      </a>
+    </p>
+
+    <p>
+      <a href="https://instagram.com/YOUR_USERNAME" target="_blank">
+        $ instagram
+      </a>
+    </p>
+
+    <p>
+      <a href="https://x.com/YOUR_USERNAME" target="_blank">
+        $ X
+      </a>
+    </p>
+
+  </div>
+</section>
+
+    <p class="footer">© 2026 Anar Ahmadzada — infrastructure that thinks.</p>
+  </main>
+  <script>
+const canvas = document.getElementById("matrix");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+const chars = "01アイウエオカキクケコサシスセソ";
+const fontSize = 14;
+let columns = Math.floor(canvas.width / fontSize);
+let drops = Array(columns).fill(1);
+
+function drawMatrix() {
+  ctx.fillStyle = "rgba(5, 7, 4, 0.08)";
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+  ctx.fillStyle = "#00ff88";
+  ctx.font = fontSize + "px monospace";
+
+  for (let i = 0; i < drops.length; i++) {
+    const text = chars[Math.floor(Math.random() * chars.length)];
+    ctx.fillText(text, i * fontSize, drops[i] * fontSize);
+
+    if (drops[i] * fontSize > canvas.height && Math.random() > 0.975) {
+      drops[i] = 0;
+    }
+
+    drops[i]++;
+  }
+}
+
+setInterval(drawMatrix, 45);
+
+window.addEventListener("resize", () => {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
+  columns = Math.floor(canvas.width / fontSize);
+  drops = Array(columns).fill(1);
+});
+</script>
+</body>
+</html>
